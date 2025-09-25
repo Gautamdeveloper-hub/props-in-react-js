@@ -1,0 +1,9 @@
+.footer{
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px;
+    position:fixed;
+    bottom:0; /* bottom and position used to end footer*/
+    width: 100%;
+
+}
